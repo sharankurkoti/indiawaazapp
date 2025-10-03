@@ -1,0 +1,13 @@
+
+npx expo start --web
+
+
+PS E:\indiawaazapp\mobile> npx expo upgrade
+
+  $ expo upgrade is not supported in the local CLI, please use expo-cli upgrade instead
+
+PS E:\indiawaazapp\mobile> 
+
+
+npm install -g expo-cli
+
